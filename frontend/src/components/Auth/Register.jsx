@@ -58,7 +58,7 @@ const Register = () => {
       <section className="authPage">
         <div className="container">
           <div className="header">
-            <img src="/careerconnect-black.png" alt="logo" />
+            <img src="talentbridge-white.png" alt="TalentBridge" />
             <h3>Create a new account</h3>
           </div>
           <form>
